@@ -83,6 +83,12 @@ const Skills = () => {
         },
         {
             id:9,
+            name:'ShadCn & RadixUi',
+            desc: 'A modern UI toolkit built on top of Radix UI and Tailwind CSS, providing accessible, customizable, and reusable components for building high-quality web interfaces.'
+
+        },
+        {
+            id:10,
             name:'SEO',
             desc:'SEO, or Search Engine Optimization, is the practice of optimizing a website to increase its visibility and rank higher in search engine results',
             icon:(<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" >
@@ -91,7 +97,7 @@ const Skills = () => {
             )
         },
         {
-            id:10,
+            id:11,
             name:'npm',
             desc:'Taking advantage of node package manager in react.js / next.js projects to implement famous react libraries. Some of them includes react-select, react',
             icon:(<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" >
@@ -100,7 +106,7 @@ const Skills = () => {
                 )
         },
         {
-            id:11,
+            id:12,
             name:'JavaScript',
             desc:'The Programming Language for the Web that can calculate, manipulate and validate data.',
             icon:(<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" >
@@ -109,12 +115,12 @@ const Skills = () => {
                 )
         },
         {
-            id:12,
+            id:13,
             name:'Teaching',
             desc:'tutering both private and grouped class'
         },
         {
-            id:13,
+            id:14,
             name:'ICDL',
             desc:'I have passes the ICDL course in Mojtameh Fani Enqelab'
         },

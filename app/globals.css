@@ -1,8 +1,76 @@
 @import "tailwindcss";
-@font-face{font-family:Vazirmatn;src:url('/Font/vazirmatn/Vazirmatn-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:Vazirmatn;src:url('/Font/vazirmatn/Vazirmatn-Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:Vazirmatn;src:url('/Font/vazirmatn/Vazirmatn-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:Vazirmatn;src:url('/Font/vazirmatn/Vazirmatn-Black.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}
-html{scroll-behavior:smooth}body{margin:0;background:#07090f;font-family:Arial,Helvetica,sans-serif}.text-stroke{-webkit-text-stroke:1px rgba(255,255,255,.16);color:transparent}.grid-mask{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent)}.noise{background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
-[dir="rtl"]{font-family:Vazirmatn,Tahoma,Arial,sans-serif}[dir="rtl"] h1{font-size:clamp(2.5rem,6vw,4rem)!important;line-height:1.2!important;letter-spacing:-.035em!important}[dir="rtl"] h2{font-size:clamp(2rem,5vw,3.25rem)!important;line-height:1.25!important;letter-spacing:-.03em!important}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@font-face {
+  font-family: Vazirmatn;
+  src: url("/Font/vazirmatn/Vazirmatn-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Vazirmatn;
+  src: url("/Font/vazirmatn/Vazirmatn-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Vazirmatn;
+  src: url("/Font/vazirmatn/Vazirmatn-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Vazirmatn;
+  src: url("/Font/vazirmatn/Vazirmatn-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #07090f;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.16);
+  color: transparent;
+}
+.grid-mask {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+.noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E");
+}
+[dir="rtl"] {
+  font-family: Vazirmatn, Tahoma, Arial, sans-serif;
+}
+[dir="rtl"] h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem) !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.035em !important;
+}
+[dir="rtl"] h2 {
+  font-size: clamp(2rem, 5vw, 3.25rem) !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.03em !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

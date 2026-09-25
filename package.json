@@ -6,7 +6,9 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "format": "prettier --write \"app/**/*.{js,jsx,css}\" \"components/**/*.{js,jsx}\"",
+    "format:check": "prettier --check \"app/**/*.{js,jsx,css}\" \"components/**/*.{js,jsx}\""
   },
   "dependencies": {
     "aos": "^2.3.4",
@@ -25,6 +27,7 @@
     "@tailwindcss/postcss": "^4.0.13",
     "eslint": "^9",
     "eslint-config-next": "15.2.2",
+    "prettier": "^3.9.9",
     "tailwindcss": "^4.0.13"
   }
 }

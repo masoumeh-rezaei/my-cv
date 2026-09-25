@@ -9,6 +9,7 @@ import restaurant from "../../public/Images/projectResturant2.png";
 import todo from "../../public/Images/project.todo.png";
 import expense from "../../public/Images/project.expensse.png";
 import car from "../../public/Images/project-.png";
+import dashboard from "../../public/Images/project-admin-panel.png";
 const data = [
   [
     "OCR Platform",
@@ -26,6 +27,14 @@ const data = [
     "https://e-commerce-store-mashop.vercel.app/",
     "https://github.com/masoumeh-rezaei/e-commerce-store",
   ],
+    [
+        "Dashboard-Shadcn",
+        "Dashboard",
+        dashboard,
+        ["Next", "Tailwind", "Responsive UI","shadCN"],
+        "https://dashboard-shadcn-ui-5mlx.vercel.app/",
+        "https://github.com/masoumeh-rezaei/Dashboard-shadcn-ui",
+    ],
   [
     "Portfolio",
     "Personal Brand",
